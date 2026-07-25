@@ -230,7 +230,7 @@ Debes añadir a tu `settings.json` esta configuración:
 ```json
 "github.copilot.chat.commitMessageGeneration.instructions": [
     {
-          "file": ".github/instructions/git-commit.instructions.md"
+        "file": ".github/instructions/git-commit.instructions.md"
     }
 ],
 ```
